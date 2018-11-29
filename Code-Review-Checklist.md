@@ -11,8 +11,9 @@
 - [ ] There are no unused files
 - [ ] There are no typos/spelling mistakes
 - [ ] There are no intellij/eclipse errors
-- [ ] Can any code be replaced with a library or build in function
-
+- [ ] Can any code be replaced with a library or built-in function
+- [ ] There aren't any magic strings which can be removed/substituted
+- [ ] Exceptions are only used for exceptional cases i.e. during normal course of operation exceptions are not used
 
 
 ### Java/Springboot
@@ -20,6 +21,8 @@
 - [ ] Are all Controller methods properly documented using @Api tags and javadoc comments
 - [ ] The project builds successfully
 - [ ] All the unit tests pass
+- [ ] There aren't any unused imports
+
 
 ### Swagger
 - [ ] The swagger UI displays properly
