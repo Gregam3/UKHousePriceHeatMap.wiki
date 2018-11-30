@@ -1,3 +1,4 @@
+```
 ### All Code
 - [ ] Looked over the code for errors
 - [ ] The code is written using coding standards/guidelines
@@ -38,3 +39,4 @@
 - [ ] Don't edit props within a component
 - [ ] All components have a display name
 - [ ] There aren't any ide errors
+```
